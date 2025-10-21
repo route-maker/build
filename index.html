@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Route Planner</title>
+    <style>
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0; 
+            padding: 20px; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 600px;
+        }
+        h1 { color: #1e293b; margin-bottom: 20px; }
+        .status { 
+            background: #d1fae5; 
+            border: 2px solid #10b981; 
+            border-radius: 12px; 
+            padding: 20px; 
+            margin: 20px 0;
+            color: #065f46;
+            font-weight: 600;
+        }
+        .info {
+            background: #dbeafe;
+            border: 2px solid #3b82f6;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+            color: #1e40af;
+        }
+        .urls {
+            background: #f8fafc;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .url {
+            display: block;
+            margin: 10px 0;
+            padding: 10px;
+            background: #3b82f6;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+        .url:hover { background: #2563eb; }
+        .password {
+            background: #fef3c7;
+            border: 2px solid #f59e0b;
+            border-radius: 12px;
+            padding: 15px;
+            margin: 20px 0;
+            color: #92400e;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Route Planner - Live Demo</h1>
+        
+        <div class="status">
+            ✅ Route Planner is running successfully!
+        </div>
+        
+        <div class="info">
+            <strong>Features:</strong><br>
+            • Route planning and optimization<br>
+            • Live admin panel with password protection<br>
+            • Driver mobile interface<br>
+            • Google Maps integration<br>
+            • Address autocomplete<br>
+            • PWA support<br>
+            • Shareable links
+        </div>
+        
+        <div class="urls">
+            <strong>Test URLs:</strong><br>
+            <a href="/" class="url">🏠 Main App</a>
+            <a href="/driver/2025-10-20" class="url">🚗 Driver View</a>
+            <a href="/admin/2025-10-20" class="url">👨‍💼 Admin Panel</a>
+        </div>
+        
+        <div class="password">
+            🔐 Admin Password: <strong>RoutenAdmin90!</strong>
+        </div>
+        
+        <div class="info">
+            <strong>Note:</strong> This is a demo version. For production deployment, 
+            use the deployment packages provided (Render.com, Netlify, etc.)
+        </div>
+    </div>
+</body>
+</html>
